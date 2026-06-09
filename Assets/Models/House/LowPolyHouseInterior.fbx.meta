@@ -1,0 +1,415 @@
+fileFormatVersion: 2
+guid: 98d53c7160330de468164650326b528d
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Battiscopa
+    second: {fileID: 2100000, guid: 4d3d40946e17618448f85b073866a6c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Default_Material
+    second: {fileID: 2100000, guid: 16cc5dca7b2661d44b3844259f4db1fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TV
+    second: {fileID: 2100000, guid: 257aef11a2c164446bac670df4f0390f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: anelli_doccia
+    second: {fileID: 2100000, guid: 3b276b411e976834f81cbd39278f55c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ante
+    second: {fileID: 2100000, guid: a40f6cd1a0b2e194e92041d0b4e1a314, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: armadio_a_muro
+    second: {fileID: 2100000, guid: 8d7e171546d6741419f8cfd82e64e57a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: asta
+    second: {fileID: 2100000, guid: 7bcbf5ed3f9ca6f4fb1b6fe85a9b266d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bastone_doccia
+    second: {fileID: 2100000, guid: d0d05c4576b448f42a6e2a891fc6f121, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bicchieri
+    second: {fileID: 2100000, guid: fbb15f66a2c33a847a08018101e57620, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: comodino1
+    second: {fileID: 2100000, guid: a5a2b618baa0e0f4aa8077e341793251, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: coperta
+    second: {fileID: 2100000, guid: 74901668fe684e842a0fef396210fedb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: corrimano
+    second: {fileID: 2100000, guid: 41a68853fe9a95e4dbf7fa91f387279d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cuscini
+    second: {fileID: 2100000, guid: 6348679b0adb9774ea60e7fa9d27e8b2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: cuscino
+    second: {fileID: 2100000, guid: 9ace2a1e513605d46bcabaa7300b097d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: divano_e_poltrone
+    second: {fileID: 2100000, guid: 88f19fdff65b0c74ab63b33a54b8dd97, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fornelli1
+    second: {fileID: 2100000, guid: a39e0e04ff036a74ea9694146f7abd37, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fornelli_piano
+    second: {fileID: 2100000, guid: ac12bb3078cc6b44e85764d56bbb83bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fornelli_sostegni
+    second: {fileID: 2100000, guid: 4e544a7db93468647b42d6664df9d5ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: forno
+    second: {fileID: 2100000, guid: a97352ab1f13e5a4da2f7d9848e4dbf0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: forno2
+    second: {fileID: 2100000, guid: 8e7de7f7c9a974845bded25355b4ec3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: forno3
+    second: {fileID: 2100000, guid: ade4a48f19f9c1c4284139a8a037092b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: forno4
+    second: {fileID: 2100000, guid: 0013836667c0fa34aae5191539a1d5bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: frigo
+    second: {fileID: 2100000, guid: 3dc56f4f445e64d409561eb68455b9a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gradini
+    second: {fileID: 2100000, guid: 4ded226539978eb4eb562986c46bea61, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1
+    second: {fileID: 2100000, guid: c9e820265f58b88429e678a05dabd625, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lampada_metallo
+    second: {fileID: 2100000, guid: 2d9f6559dde60ca43bf1f529bd8efb74, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lampada_stoffa
+    second: {fileID: 2100000, guid: 96ce1bfe3ffbb304d8486fdd9bbf72c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: letto1
+    second: {fileID: 2100000, guid: ef3241a07bb1291468954a7e2cb468d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: materasso
+    second: {fileID: 2100000, guid: 7d17ec03386cfb741a937dcbd46f0c30, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobiletto
+    second: {fileID: 2100000, guid: ff9d8245be660074e82ee0fa84bf1df6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_cucina
+    second: {fileID: 2100000, guid: 5e225a99474895e4eacd7db13f07afd3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_lampada_filo
+    second: {fileID: 2100000, guid: 4ed138e590e537b48a13b3ecc30c9aa5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_lampada_lampadina
+    second: {fileID: 2100000, guid: e40fc0f376ec92e4789bcd56eea86b7b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_lampada_plafoniera
+    second: {fileID: 2100000, guid: dff4fe6a27e27cd478cd0feb3c8dd483, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_libreria
+    second: {fileID: 2100000, guid: 751d3ed06bb80264cb775b4e0ee0d3bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_scrivania_cassetti
+    second: {fileID: 2100000, guid: cc7f5441b7689d8439351dc99b7faf94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_scrivania_libro1
+    second: {fileID: 2100000, guid: 1a29c7e5511f3f44da1b5e7273cc6b06, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_scrivania_libro2
+    second: {fileID: 2100000, guid: 4c249dc68f8deda499325813738ca122, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_scrivania_maniglie
+    second: {fileID: 2100000, guid: 6885008321e02b14a95506961fac90e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_scrivania_pareti
+    second: {fileID: 2100000, guid: c7a250d527151664baaf4b9378d2f077, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_scrivania_piano
+    second: {fileID: 2100000, guid: de8a6935782255c408f415715a52848c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_scrivania_portapenne
+    second: {fileID: 2100000, guid: c01c4395f3dace646a312455d7b5f61c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_scrivania_zampe
+    second: {fileID: 2100000, guid: e167ccce20c0f1d4db4dd72733d305ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mobili_esportati_termosifone
+    second: {fileID: 2100000, guid: 61a08230bb47a7f4b98aeaf5cdfa46f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pareti_casa
+    second: {fileID: 2100000, guid: 859035be359048e46aa4779f1b7cc581, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pavimento_piano_terra
+    second: {fileID: 2100000, guid: 194058a5c2050964f97b5f5c8c8b093d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pavimento_primo_piano
+    second: {fileID: 2100000, guid: 81082c7b79966f24fb16ee62fd1a3e58, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pomelli
+    second: {fileID: 2100000, guid: 178c4b79b82e6d2428022e178c7dd5c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pomelli1
+    second: {fileID: 2100000, guid: c13c08ed499a4ae4597bcd6608533617, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: porte_legno
+    second: {fileID: 2100000, guid: c478e53690452b44a981c7bc8284675c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: porte_maniglie
+    second: {fileID: 2100000, guid: 6d2350f8195e4ff4a84adfc0e0a32520, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sanitari_ceramica
+    second: {fileID: 2100000, guid: cf588f1d2233ec641adbeb81b207c89b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sanitari_metallo
+    second: {fileID: 2100000, guid: 9136830336e70d745bbc9fe23cdd4f5f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sedie_metallo
+    second: {fileID: 2100000, guid: 03e40607cc8582d4a80401e35b6608b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sedie_piano
+    second: {fileID: 2100000, guid: 2d7b7a9702b6542479c8e1baafb34e18, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tappeto
+    second: {fileID: 2100000, guid: ca6a0e3929cd1374bb08d3fb1fdc586f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tavolino_legno
+    second: {fileID: 2100000, guid: 509cf7c528b292743be64e8ecb0dc31d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tavolino_metallo
+    second: {fileID: 2100000, guid: 575bedf0cd1d9ef41a4276f5c5ea5a00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tavolo
+    second: {fileID: 2100000, guid: e4b12f6005769c94ca724de60658d505, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tenda_doccia
+    second: {fileID: 2100000, guid: 51a3edd4bd8adee4585abdf5c3a9bbbb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tovaglia
+    second: {fileID: 2100000, guid: 7d713525a237baa44b2fba149ba1371a, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
